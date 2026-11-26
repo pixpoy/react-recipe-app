@@ -1,0 +1,32 @@
+.popular-container,
+.veggie-container {
+    margin-top: 6px;
+}
+
+.popular-container h1,
+.veggie-container h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(26px, 3vw, 36px);
+    margin-bottom: 6px;
+    color: #25241f;
+}
+
+.popular-container .splide,
+.veggie-container .splide {
+    padding: 8px 2px 18px;
+}
+
+.splide__arrow {
+    width: 42px;
+    height: 42px;
+    background: #fff;
+    opacity: 1;
+    border: 1px solid #eee6da;
+    box-shadow: 0 8px 24px rgba(89, 67, 40, 0.12);
+}
+
+.splide__arrow svg {
+    width: 16px;
+    height: 16px;
+    fill: #f77121;
+}
